@@ -1,6 +1,3 @@
-<img width="1080" height="2400" alt="weather_app" src="https://github.com/user-attachments/assets/6fb330b3-a73f-42f2-ba19-bea83e0ce5b5" />
-
-
 # 🌤️ Weather App
 
 A simple Android weather application built using **Android Studio** that allows users to check weather information through a clean and easy-to-use interface.
@@ -99,15 +96,7 @@ If the application requires an API key, add your API key according to the config
 
 ## 📸 Screenshots
 
-Add screenshots of the application here to make the repository more attractive to recruiters.
-
-Example:
-
-```markdown
-![Home Screen](screenshots/home_screen.png)
-```
-
-You can add screenshots under a dedicated `screenshots/` directory.
+<img width="1080" height="2400" alt="weather_app" src="https://github.com/user-attachments/assets/6fb330b3-a73f-42f2-ba19-bea83e0ce5b5" />
 
 ## 🔮 Future Improvements
 
